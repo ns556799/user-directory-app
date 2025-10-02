@@ -1,4 +1,11 @@
-import { createSlice, createAsyncThunk, PayloadAction } from "@reduxjs/toolkit";
+// createAsyncThunk handles async API calls, automatically dispatching pending etc
+// extraReducers listens for actions and updates state
+
+import {
+  createSlice,
+  createAsyncThunk,
+  type PayloadAction,
+} from "@reduxjs/toolkit";
 import axios from "axios";
 import type { User } from "../types/user";
 
